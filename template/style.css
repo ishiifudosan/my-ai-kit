@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.slide {
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.slide:nth-child(odd) {
+  background: #f7f7f7;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+ul {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #c0392b;
+}
+
+.exterior,
+.floorplan {
+  max-width: 400px;
+  width: 100%;
+  margin-top: 1.5rem;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.header-bar {
+  background: #2c3e50;
+  color: #fff;
+}
+
+.header-bar .price {
+  color: #ffd166;
+}
+
+.spec-table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 500px;
+  font-size: 1.1rem;
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.spec-table th {
+  width: 9rem;
+  background: #eef2f5;
+  font-weight: normal;
+  color: #555;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.8rem 1.6rem;
+  background: #118ab2;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0.3rem;
+  font-size: 1.1rem;
+}

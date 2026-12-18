@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>物件紹介</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="slide header-bar">
+    <h1>{{物件名}}</h1>
+    <p class="price">{{価格}}</p>
+    <p>{{間取り}}／{{専有面積}}／{{最寄駅}}</p>
+  </section>
+
+  <section class="slide">
+    <h2>外観</h2>
+    <img class="exterior" src="assets/exterior.svg" alt="外観イラスト">
+  </section>
+
+  <section class="slide">
+    <h2>物件概要</h2>
+    <table class="spec-table">
+      <tr><th>価格</th><td>{{価格}}</td></tr>
+      <tr><th>所在地</th><td>{{所在地}}</td></tr>
+      <tr><th>交通</th><td>{{最寄駅}}</td></tr>
+      <tr><th>間取り</th><td>{{間取り}}</td></tr>
+      <tr><th>専有面積</th><td>{{専有面積}}</td></tr>
+      <tr><th>所在階／階数</th><td>{{所在階}}／{{総階数}}</td></tr>
+      <tr><th>総戸数</th><td>{{総戸数}}</td></tr>
+      <tr><th>建物構造</th><td>{{構造}}</td></tr>
+      <tr><th>築年月</th><td>{{築年月}}</td></tr>
+      <tr><th>管理費</th><td>{{管理費}}</td></tr>
+      <tr><th>修繕積立金</th><td>{{修繕積立金}}</td></tr>
+      <tr><th>取引態様</th><td>{{取引態様}}</td></tr>
+      <tr><th>現況</th><td>{{現況}}</td></tr>
+      <tr><th>引渡し</th><td>{{引渡し}}</td></tr>
+    </table>
+  </section>
+
+  <section class="slide">
+    <h2>間取り</h2>
+    <img class="floorplan" src="assets/floorplan.svg" alt="間取りイラスト">
+  </section>
+
+  <section class="slide">
+    <h2>アクセス</h2>
+    <ul>
+      <li>{{最寄駅}}</li>
+      <li>{{周辺施設1}}</li>
+      <li>{{周辺施設2}}</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <h2>お問い合わせ</h2>
+    <p>{{会社名}}</p>
+    <p>連絡先：{{電話番号}}</p>
+    <p><a class="cta" href="mailto:{{メールアドレス}}?subject=資料請求">資料請求はこちら</a></p>
+    <p><a class="cta" href="tel:{{電話番号}}">お問合せはこちら</a></p>
+  </section>
+
+</body>
+</html>

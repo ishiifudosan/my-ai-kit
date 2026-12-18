@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="間取りイラスト">
+  <rect x="10" y="10" width="380" height="240" fill="#fff" stroke="#333" stroke-width="3"/>
+  <line x1="10" y1="130" x2="230" y2="130" stroke="#333" stroke-width="2"/>
+  <line x1="230" y1="10" x2="230" y2="250" stroke="#333" stroke-width="2"/>
+  <line x1="230" y1="190" x2="390" y2="190" stroke="#333" stroke-width="2"/>
+  <line x1="310" y1="190" x2="310" y2="250" stroke="#333" stroke-width="2"/>
+  <text x="110" y="75" text-anchor="middle" font-size="16">LDK</text>
+  <text x="110" y="195" text-anchor="middle" font-size="14">洋室</text>
+  <text x="305" y="105" text-anchor="middle" font-size="14">洋室</text>
+  <text x="270" y="225" text-anchor="middle" font-size="12">玄関</text>
+  <text x="350" y="225" text-anchor="middle" font-size="12">WIC</text>
+</svg>
